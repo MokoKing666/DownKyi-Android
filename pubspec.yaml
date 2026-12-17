@@ -15,7 +15,7 @@ dependencies:
   tdesign_flutter: ^1.1.0
 
   # 状态管理
-  provider: ^6.1.0
+  provider: ^6.1.6
 
   # 任务持久化
   sqflite: ^2.3.0
